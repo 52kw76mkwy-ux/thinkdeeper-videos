@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>thinkdeeper-bot – Anmeldung</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:60px auto;padding:0 20px;line-height:1.6}code{display:block;word-break:break-all;background:#f2f2f2;padding:12px;border-radius:8px}</style></head>
+<body>
+<h1>Anmeldung abgeschlossen</h1>
+<p>Du kannst diesen Tab schließen. Claude liest den Code selbst aus.</p>
+<p>Code:</p><code id="code">–</code>
+<script>
+const p=new URLSearchParams(location.search);
+document.getElementById('code').textContent=p.get('code')||p.get('error')||'kein Code';
+</script>
+</body></html>
